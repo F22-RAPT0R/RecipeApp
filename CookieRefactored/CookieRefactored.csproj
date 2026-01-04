@@ -7,8 +7,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Folder Include="UserInterface - Copy %282%29 - Copy - Copy - Copy\" />
-  </ItemGroup>
-
 </Project>

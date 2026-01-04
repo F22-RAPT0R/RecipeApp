@@ -1,5 +1,5 @@
 <Solution>
   <Project Path="006_Cookie/006_Cookie.csproj" />
-  <Project Path="ConsoleApp1/GameDataParser_007.csproj" Id="8023a707-fc7b-4ce0-b0e6-b2402300bd1b" />
   <Project Path="CookieRefactored/CookieRefactored.csproj" Id="912444e2-cb31-45fc-80c8-1b707b6efda6" />
+  <Project Path="Test/Test.csproj" />
 </Solution>
